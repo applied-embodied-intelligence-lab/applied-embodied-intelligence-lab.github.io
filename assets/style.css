@@ -535,7 +535,9 @@ a.sem-title:hover{ color:var(--copper); }
 .notice-body h3{ font-size:13px; font-weight:700; margin:18px 0 6px; padding-bottom:4px; border-bottom:1px solid var(--line); }
 .notice-body ul{ padding-left:18px; }
 .notice-areas{ list-style:none; padding-left:0 !important; }
-.notice-areas b{ font-family:'JetBrains Mono', monospace; font-size:11.5px; color:var(--copper); display:inline-block; min-width:64px; }
+/* 영문 키워드는 왼쪽 칸, 설명은 오른쪽 칸 — 줄바꿈돼도 설명 첫 글자 위치에 맞춰 내려감 */
+.notice-areas li{ display:grid; grid-template-columns:64px 1fr; align-items:baseline; }
+.notice-areas b{ font-family:'JetBrains Mono', monospace; font-size:11.5px; color:var(--copper); }
 .notice-chips{ display:flex; gap:8px; flex-wrap:wrap; }
 .notice-chips span{ font-family:'JetBrains Mono', monospace; font-size:11.5px; border:1px solid var(--steel); padding:5px 11px; color:var(--steel); }
 .notice-contact{ margin-top:20px; padding:14px 16px; background:#fff; border:1px solid var(--line); font-size:13px; }
