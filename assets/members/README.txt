@@ -10,7 +10,6 @@ members.html이 찾고 있는 파일명:
   - assets/members/undergrad1.jpg   (강준규)
   - assets/members/undergrad2.jpg   (노동현)
   - assets/members/undergrad3.jpg   (배성태)
-  - assets/members/undergrad4.jpg   (신도윤)
   - assets/members/undergrad5.jpg   (이도훈)
   - assets/members/undergrad6.jpg   (이서준)
   - assets/members/undergrad7.jpg   (최준근)
